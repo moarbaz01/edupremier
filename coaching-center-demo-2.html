@@ -1,0 +1,1037 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>EduPremier Coaching | Achieve Better Results</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#181c1e",
+              "outline-variant": "#c4c6cf",
+              "secondary-fixed-dim": "#ffb866",
+              "on-secondary-fixed": "#2b1700",
+              error: "#ba1a1a",
+              "on-surface-variant": "#43474e",
+              "surface-container": "#ebeef0",
+              "primary-container": "#1a365d",
+              "surface-tint": "#455f88",
+              "on-tertiary-container": "#959fb3",
+              "on-surface": "#181c1e",
+              "on-primary-fixed-variant": "#2d476f",
+              "tertiary-fixed-dim": "#bdc7dc",
+              "secondary-container": "#ffb55c",
+              "surface-container-low": "#f1f4f6",
+              "tertiary-container": "#2c3647",
+              "surface-container-high": "#e5e9eb",
+              "inverse-surface": "#2d3133",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#86a0cd",
+              "error-container": "#ffdad6",
+              secondary: "#875200",
+              "on-secondary": "#ffffff",
+              tertiary: "#172131",
+              "surface-container-highest": "#e0e3e5",
+              "on-error": "#ffffff",
+              "primary-fixed": "#d6e3ff",
+              surface: "#f7fafc",
+              "primary-fixed-dim": "#adc7f7",
+              "surface-dim": "#d7dadc",
+              "inverse-on-surface": "#eef1f3",
+              primary: "#002045",
+              outline: "#74777f",
+              "inverse-primary": "#adc7f7",
+              "on-tertiary-fixed-variant": "#3d4759",
+              "on-primary-fixed": "#001b3c",
+              "on-tertiary-fixed": "#121c2c",
+              "on-secondary-fixed-variant": "#673d00",
+              "tertiary-fixed": "#d9e3f9",
+              "on-tertiary": "#ffffff",
+              "surface-variant": "#e0e3e5",
+              "on-secondary-container": "#744600",
+              background: "#f7fafc",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed": "#ffddba",
+              "surface-bright": "#f7fafc",
+              "on-error-container": "#93000a",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "margin-mobile": "20px",
+              "container-max": "1280px",
+              base: "8px",
+              gutter: "24px",
+              "margin-desktop": "64px",
+              "section-gap": "80px",
+            },
+            fontFamily: {
+              "headline-lg-mobile": ["Montserrat"],
+              "headline-lg": ["Montserrat"],
+              caption: ["Inter"],
+              "body-lg": ["Inter"],
+              "body-md": ["Inter"],
+              "headline-md": ["Montserrat"],
+              "display-lg": ["Montserrat"],
+              "label-md": ["Inter"],
+            },
+            fontSize: {
+              "headline-lg-mobile": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "600" },
+              ],
+              caption: ["12px", { lineHeight: "16px", fontWeight: "400" }],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .material-symbols-outlined.filled {
+        font-variation-settings: "FILL" 1;
+      }
+
+      .shadow-level-2 {
+        box-shadow: 0 4px 20px rgba(0, 32, 69, 0.08);
+      }
+      .shadow-level-3 {
+        box-shadow: 0 10px 32px rgba(0, 32, 69, 0.12);
+      }
+
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container"
+  >
+    <!-- TopNavBar -->
+    <header
+      class="bg-surface/80 dark:bg-surface/80 backdrop-blur-md shadow-sm dark:shadow-none docked full-width top-0 sticky z-50"
+    >
+      <div
+        class="max-w-container-max mx-auto flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4"
+      >
+        <a
+          class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed"
+          href="#home"
+        >
+          EduPremier Coaching
+        </a>
+        <nav class="hidden md:flex gap-gutter items-center">
+          <a
+            class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-tertiary-container transition-colors duration-200"
+            href="#home"
+            >Home</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-tertiary-container transition-colors duration-200"
+            href="#courses"
+            >Courses</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-tertiary-container transition-colors duration-200"
+            href="#results"
+            >Results</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-tertiary-container transition-colors duration-200"
+            href="#about"
+            >About</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-tertiary-container transition-colors duration-200"
+            href="#testimonials"
+            >Testimonials</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-tertiary-container transition-colors duration-200"
+            href="#contact"
+            >Contact</a
+          >
+        </nav>
+        <a
+          class="hidden md:inline-flex items-center justify-center bg-primary text-on-primary font-headline-md text-label-md px-6 py-3 rounded-lg hover:bg-primary/90 transition-colors shadow-level-2 active:scale-95 duration-150"
+          href="#contact"
+        >
+          Call Now
+        </a>
+        <button
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="md:hidden text-primary p-2"
+          id="mobile-menu-button"
+          type="button"
+        >
+          <span class="material-symbols-outlined" id="mobile-menu-icon">menu</span>
+        </button>
+      </div>
+      <div
+        class="hidden md:hidden border-t border-outline-variant bg-surface/95 px-margin-mobile py-4 shadow-level-2"
+        id="mobile-menu"
+      >
+        <nav class="flex flex-col gap-3">
+          <a class="text-primary font-label-md text-label-md" href="#home">Home</a>
+          <a class="text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" href="#courses">Courses</a>
+          <a class="text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" href="#results">Results</a>
+          <a class="text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" href="#about">About</a>
+          <a class="text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" href="#testimonials">Testimonials</a>
+          <a class="text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!-- Hero Section -->
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden"
+        id="home"
+      >
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="flex-1 space-y-6">
+            <h1 class="font-display-lg text-display-lg text-primary">
+              Achieve Better Results with Expert Coaching
+            </h1>
+            <p
+              class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl"
+            >
+              Personal guidance, regular tests, doubt-solving, and
+              result-focused learning for every student.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 pt-4">
+              <a
+                class="bg-secondary-container text-primary font-headline-md text-label-md px-8 py-4 rounded-lg hover:bg-secondary-container/90 transition-colors shadow-level-2 text-center"
+                href="#contact"
+              >
+                Book Free Demo Class
+              </a>
+              <a
+                class="border border-primary text-primary font-headline-md text-label-md px-8 py-4 rounded-lg hover:bg-primary/5 transition-colors text-center"
+                href="#courses"
+              >
+                View Courses
+              </a>
+            </div>
+            <div
+              class="grid grid-cols-2 gap-4 pt-8 mt-8 border-t border-surface-variant"
+            >
+              <div class="flex items-center gap-3">
+                <div
+                  class="bg-primary-fixed w-10 h-10 rounded-full flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined filled">school</span>
+                </div>
+                <span class="font-label-md text-label-md text-on-surface"
+                  >Experienced Faculty</span
+                >
+              </div>
+              <div class="flex items-center gap-3">
+                <div
+                  class="bg-primary-fixed w-10 h-10 rounded-full flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined filled"
+                    >assignment</span
+                  >
+                </div>
+                <span class="font-label-md text-label-md text-on-surface"
+                  >Regular Tests</span
+                >
+              </div>
+              <div class="flex items-center gap-3">
+                <div
+                  class="bg-primary-fixed w-10 h-10 rounded-full flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined filled">forum</span>
+                </div>
+                <span class="font-label-md text-label-md text-on-surface"
+                  >Doubt Support</span
+                >
+              </div>
+              <div class="flex items-center gap-3">
+                <div
+                  class="bg-primary-fixed w-10 h-10 rounded-full flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined filled">explore</span>
+                </div>
+                <span class="font-label-md text-label-md text-on-surface"
+                  >Career Guidance</span
+                >
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex-1 relative w-full aspect-square md:aspect-auto md:h-[600px] rounded-xl overflow-hidden shadow-level-3"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent z-10"
+            ></div>
+            <img
+              alt="Modern classroom"
+              class="w-full h-full object-cover"
+              data-alt="A bright, modern classroom setting in an upscale educational institute. A confident, experienced teacher is actively engaging with a diverse group of focused students. The room features clean, corporate-modern aesthetics with abundant natural light, highlighting a professional blue and white color palette. The atmosphere conveys aspirational security and academic excellence."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2pjF7umhHb9dZmAXNVYagID-HRFRApT8for5Ua7nbLuFXcUTdP1hVUhX0RS_hJnlc1W3rmMjoAOvmEgR5-gOiqCvy-RkyaQrRrmccOHbHUon36_dZKchq9gVm3c-fyPz9UD9CeJTehW-75UyYdgCkHxFwYmMLURszukyn7A9eqwlSvKLGe_NDKvc56UAemVLVARatJ5_iWjfBGBlEoESSkmwXIH9fyrU1Z9P5zI8lcVfeIxMf_T5lIO1Ed70LS4BgDOGOOE6khW8"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Courses Section -->
+      <section
+        class="bg-surface-container-low py-section-gap px-margin-mobile md:px-margin-desktop"
+        id="courses"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div class="text-center mb-12">
+            <h2
+              class="font-headline-lg text-headline-lg md:font-headline-lg md:text-headline-lg text-primary mb-4"
+            >
+              Our Programs
+            </h2>
+            <p
+              class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto"
+            >
+              Comprehensive coaching tailored for your specific academic and
+              career goals.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Course Card 1 -->
+            <div
+              class="bg-surface rounded-xl p-8 shadow-level-2 border border-transparent hover:border-primary/20 transition-all flex flex-col h-full"
+            >
+              <div class="w-full aspect-video mb-6 rounded-lg overflow-hidden">
+                <img
+                  alt="Competitive Exam Preparation"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0jZh93-7frYqvDVCv7XgasVVCbgM7DSDtv2u38kzeEMGgdi6BiI8uTDy_4V9UuvY5glzwZWJU9uNO43AZnzjRmemTL106fm8gDwTcwaFCdtnZZ9wEssLnNc4LXYF7JlNFtV1krvxEh0Qw8-Hw7QmFp6MkCCPWOy3i-YswNDQMlhw6gpJ2VtPRSV7ha71GF0_pwcUIoKjWqJB0RKegTZqmhJmGdsgagFErzwt7SlyMfKkXSGx2LHYvG6v0wLV4WnkKICvBWd-i8cw"
+                />
+              </div>
+              <h3
+                class="font-headline-md text-headline-md text-on-surface mb-2"
+              >
+                SSC / Railway / Banking
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow"
+              >
+                Intensive preparation for government competitive exams with
+                regular mock tests and shortcut techniques.
+              </p>
+              <button
+                class="w-full border border-primary text-primary font-label-md text-label-md py-3 rounded-lg hover:bg-primary hover:text-on-primary transition-colors"
+              >
+                Enquire Now
+              </button>
+            </div>
+            <!-- Course Card 2 -->
+            <div
+              class="bg-surface rounded-xl p-8 shadow-level-2 border border-transparent hover:border-primary/20 transition-all flex flex-col h-full"
+            >
+              <div class="w-full aspect-video mb-6 rounded-lg overflow-hidden">
+                <img
+                  alt="School Tuition Classes"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0jZh93-7frYqvDVCv7XgasVVCbgM7DSDtv2u38kzeEMGgdi6BiI8uTDy_4V9UuvY5glzwZWJU9uNO43AZnzjRmemTL106fm8gDwTcwaFCdtnZZ9wEssLnNc4LXYF7JlNFtV1krvxEh0Qw8-Hw7QmFp6MkCCPWOy3i-YswNDQMlhw6gpJ2VtPRSV7ha71GF0_pwcUIoKjWqJB0RKegTZqmhJmGdsgagFErzwt7SlyMfKkXSGx2LHYvG6v0wLV4WnkKICvBWd-i8cw"
+                />
+              </div>
+              <h3
+                class="font-headline-md text-headline-md text-on-surface mb-2"
+              >
+                School Tuition Classes
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow"
+              >
+                Foundation building for K-12 students with personalized
+                attention and syllabus-oriented teaching.
+              </p>
+              <button
+                class="w-full border border-primary text-primary font-label-md text-label-md py-3 rounded-lg hover:bg-primary hover:text-on-primary transition-colors"
+              >
+                Enquire Now
+              </button>
+            </div>
+            <!-- Course Card 3 -->
+            <div
+              class="bg-surface rounded-xl p-8 shadow-level-2 border border-transparent hover:border-primary/20 transition-all flex flex-col h-full"
+            >
+              <div class="w-full aspect-video mb-6 rounded-lg overflow-hidden">
+                <img
+                  alt="Commerce Classes"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0jZh93-7frYqvDVCv7XgasVVCbgM7DSDtv2u38kzeEMGgdi6BiI8uTDy_4V9UuvY5glzwZWJU9uNO43AZnzjRmemTL106fm8gDwTcwaFCdtnZZ9wEssLnNc4LXYF7JlNFtV1krvxEh0Qw8-Hw7QmFp6MkCCPWOy3i-YswNDQMlhw6gpJ2VtPRSV7ha71GF0_pwcUIoKjWqJB0RKegTZqmhJmGdsgagFErzwt7SlyMfKkXSGx2LHYvG6v0wLV4WnkKICvBWd-i8cw"
+                />
+              </div>
+              <h3
+                class="font-headline-md text-headline-md text-on-surface mb-2"
+              >
+                Commerce Classes
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow"
+              >
+                Expert guidance for Accountancy, Business Studies, and Economics
+                with practical case studies.
+              </p>
+              <button
+                class="w-full border border-primary text-primary font-label-md text-label-md py-3 rounded-lg hover:bg-primary hover:text-on-primary transition-colors"
+              >
+                Enquire Now
+              </button>
+            </div>
+            <!-- Course Card 4 -->
+            <div
+              class="bg-surface rounded-xl p-8 shadow-level-2 border border-transparent hover:border-primary/20 transition-all flex flex-col h-full"
+            >
+              <div class="w-full aspect-video mb-6 rounded-lg overflow-hidden">
+                <img
+                  alt="Typing Training"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0jZh93-7frYqvDVCv7XgasVVCbgM7DSDtv2u38kzeEMGgdi6BiI8uTDy_4V9UuvY5glzwZWJU9uNO43AZnzjRmemTL106fm8gDwTcwaFCdtnZZ9wEssLnNc4LXYF7JlNFtV1krvxEh0Qw8-Hw7QmFp6MkCCPWOy3i-YswNDQMlhw6gpJ2VtPRSV7ha71GF0_pwcUIoKjWqJB0RKegTZqmhJmGdsgagFErzwt7SlyMfKkXSGx2LHYvG6v0wLV4WnkKICvBWd-i8cw"
+                />
+              </div>
+              <h3
+                class="font-headline-md text-headline-md text-on-surface mb-2"
+              >
+                Typing / Steno Training
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow"
+              >
+                Speed and accuracy focused practical training for clerical and
+                stenographer examinations.
+              </p>
+              <button
+                class="w-full border border-primary text-primary font-label-md text-label-md py-3 rounded-lg hover:bg-primary hover:text-on-primary transition-colors"
+              >
+                Enquire Now
+              </button>
+            </div>
+            <!-- Course Card 5 -->
+            <div
+              class="bg-surface rounded-xl p-8 shadow-level-2 border border-transparent hover:border-primary/20 transition-all flex flex-col h-full"
+            >
+              <div class="w-full aspect-video mb-6 rounded-lg overflow-hidden">
+                <img
+                  alt="Exam Prep"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0jZh93-7frYqvDVCv7XgasVVCbgM7DSDtv2u38kzeEMGgdi6BiI8uTDy_4V9UuvY5glzwZWJU9uNO43AZnzjRmemTL106fm8gDwTcwaFCdtnZZ9wEssLnNc4LXYF7JlNFtV1krvxEh0Qw8-Hw7QmFp6MkCCPWOy3i-YswNDQMlhw6gpJ2VtPRSV7ha71GF0_pwcUIoKjWqJB0RKegTZqmhJmGdsgagFErzwt7SlyMfKkXSGx2LHYvG6v0wLV4WnkKICvBWd-i8cw"
+                />
+              </div>
+              <h3
+                class="font-headline-md text-headline-md text-on-surface mb-2"
+              >
+                Army / Police Exam Prep
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow"
+              >
+                Rigorous written exam preparation aligned with physical fitness
+                guidance for defense services.
+              </p>
+              <button
+                class="w-full border border-primary text-primary font-label-md text-label-md py-3 rounded-lg hover:bg-primary hover:text-on-primary transition-colors"
+              >
+                Enquire Now
+              </button>
+            </div>
+            <!-- Course Card 6 -->
+            <div
+              class="bg-surface rounded-xl p-8 shadow-level-2 border border-transparent hover:border-primary/20 transition-all flex flex-col h-full"
+            >
+              <div class="w-full aspect-video mb-6 rounded-lg overflow-hidden">
+                <img
+                  alt="Personality Development"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0jZh93-7frYqvDVCv7XgasVVCbgM7DSDtv2u38kzeEMGgdi6BiI8uTDy_4V9UuvY5glzwZWJU9uNO43AZnzjRmemTL106fm8gDwTcwaFCdtnZZ9wEssLnNc4LXYF7JlNFtV1krvxEh0Qw8-Hw7QmFp6MkCCPWOy3i-YswNDQMlhw6gpJ2VtPRSV7ha71GF0_pwcUIoKjWqJB0RKegTZqmhJmGdsgagFErzwt7SlyMfKkXSGx2LHYvG6v0wLV4WnkKICvBWd-i8cw"
+                />
+              </div>
+              <h3
+                class="font-headline-md text-headline-md text-on-surface mb-2"
+              >
+                Personality Development
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow"
+              >
+                Interview preparation, communication skills, and confidence
+                building for all-round success.
+              </p>
+              <button
+                class="w-full border border-primary text-primary font-label-md text-label-md py-3 rounded-lg hover:bg-primary hover:text-on-primary transition-colors"
+              >
+                Enquire Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Why Choose Us Section -->
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface"
+        id="why-us"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div class="text-center mb-12">
+            <h2
+              class="font-headline-lg text-headline-lg md:font-headline-lg md:text-headline-lg text-primary mb-4"
+            >
+              Why Choose EduPremier Coaching?
+            </h2>
+            <p
+              class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto"
+            >
+              We provide the best environment and resources for your academic
+              growth.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div
+              class="bg-surface-container-lowest rounded-xl p-6 shadow-level-2 border border-surface-variant flex items-center gap-4"
+            >
+              <div
+                class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary flex-shrink-0"
+              >
+                <span class="material-symbols-outlined">school</span>
+              </div>
+              <span
+                class="font-headline-md text-body-lg font-semibold text-on-surface"
+                >Experienced Teachers</span
+              >
+            </div>
+            <div
+              class="bg-surface-container-lowest rounded-xl p-6 shadow-level-2 border border-surface-variant flex items-center gap-4"
+            >
+              <div
+                class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary flex-shrink-0"
+              >
+                <span class="material-symbols-outlined">description</span>
+              </div>
+              <span
+                class="font-headline-md text-body-lg font-semibold text-on-surface"
+                >Regular Mock Tests</span
+              >
+            </div>
+            <div
+              class="bg-surface-container-lowest rounded-xl p-6 shadow-level-2 border border-surface-variant flex items-center gap-4"
+            >
+              <div
+                class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary flex-shrink-0"
+              >
+                <span class="material-symbols-outlined">forum</span>
+              </div>
+              <span
+                class="font-headline-md text-body-lg font-semibold text-on-surface"
+                >Doubt Solving Sessions</span
+              >
+            </div>
+            <div
+              class="bg-surface-container-lowest rounded-xl p-6 shadow-level-2 border border-surface-variant flex items-center gap-4"
+            >
+              <div
+                class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary flex-shrink-0"
+              >
+                <span class="material-symbols-outlined">person</span>
+              </div>
+              <span
+                class="font-headline-md text-body-lg font-semibold text-on-surface"
+                >Personal Attention</span
+              >
+            </div>
+            <div
+              class="bg-surface-container-lowest rounded-xl p-6 shadow-level-2 border border-surface-variant flex items-center gap-4"
+            >
+              <div
+                class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary flex-shrink-0"
+              >
+                <span class="material-symbols-outlined">menu_book</span>
+              </div>
+              <span
+                class="font-headline-md text-body-lg font-semibold text-on-surface"
+                >Updated Study Material</span
+              >
+            </div>
+            <div
+              class="bg-surface-container-lowest rounded-xl p-6 shadow-level-2 border border-surface-variant flex items-center gap-4"
+            >
+              <div
+                class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary flex-shrink-0"
+              >
+                <span class="material-symbols-outlined">explore</span>
+              </div>
+              <span
+                class="font-headline-md text-body-lg font-semibold text-on-surface"
+                >Career Counselling</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Results Section -->
+      <section
+        class="bg-primary text-on-primary py-section-gap px-margin-mobile md:px-margin-desktop"
+        id="results"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+              <div
+                class="font-display-lg text-display-lg text-secondary-container mb-2"
+              >
+                500+
+              </div>
+              <div class="font-label-md text-label-md text-primary-fixed-dim">
+                Students Trained
+              </div>
+            </div>
+            <div>
+              <div
+                class="font-display-lg text-display-lg text-secondary-container mb-2"
+              >
+                95%
+              </div>
+              <div class="font-label-md text-label-md text-primary-fixed-dim">
+                Student Satisfaction
+              </div>
+            </div>
+            <div>
+              <div
+                class="font-display-lg text-display-lg text-secondary-container mb-2"
+              >
+                10+
+              </div>
+              <div class="font-label-md text-label-md text-primary-fixed-dim">
+                Years Experience
+              </div>
+            </div>
+            <div>
+              <div
+                class="font-display-lg text-display-lg text-secondary-container mb-2"
+              >
+                Weekly
+              </div>
+              <div class="font-label-md text-label-md text-primary-fixed-dim">
+                Test Series
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About Mentor Section -->
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-low"
+        id="about"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div
+            class="flex flex-col md:flex-row items-center gap-12 bg-surface rounded-xl overflow-hidden shadow-level-2"
+          >
+            <div
+              class="w-full md:w-1/2 aspect-square md:aspect-auto md:h-[500px] bg-surface-variant"
+            >
+              <img
+                alt="Praveen Sir - Founder &amp; Mentor"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnAgAvFAyWw0nNKde_pu-E2TFYP9RiztY2arn26-eH0HxPv7Gh-3ubzerk4VB2F3ik8zcCvL4fZolgoEQ2E7QQdwnb5c9q7cRhiU0vXiIf1lSbxTWjUPHnykVQVrANVfwgte2UQvQyZKzbF4uI5f88Ctd9onc0PTkEA0fBeCXJqMsUVngtsMHAWL_rB9AvyWwEZbYwbIivR5TccJYiCysl_UjyO_ddh4ZQFZIH_-yKv_avr0WYlaxGbl1tY_irovzNGN0hjcCePLk"
+              />
+            </div>
+            <div class="w-full md:w-1/2 p-8 md:p-12">
+              <h2 class="font-headline-lg text-headline-lg text-primary mb-2">
+                Praveen Sir
+              </h2>
+              <h3
+                class="font-body-lg text-body-lg text-secondary font-medium mb-6"
+              >
+                Founder &amp; Mentor
+              </h3>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant leading-relaxed"
+              >
+                "Not just a teacher, but a true mentor who helps students
+                improve confidence, logical thinking, observation skills, and
+                exam performance."
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Testimonials Section -->
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface"
+        id="testimonials"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div class="text-center mb-12">
+            <h2
+              class="font-headline-lg text-headline-lg md:font-headline-lg md:text-headline-lg text-primary mb-4"
+            >
+              What Our Students Say
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div
+              class="bg-surface-container-lowest rounded-xl p-8 shadow-level-2 border border-surface-variant"
+            >
+              <div class="flex items-center gap-4 mb-4">
+                <div
+                  class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-headline-md text-headline-md"
+                >
+                  A
+                </div>
+                <div
+                  class="font-label-md text-label-md font-bold text-on-surface"
+                >
+                  Ananya Sharma
+                </div>
+              </div>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant italic"
+              >
+                "The doubt-solving sessions are a lifesaver. Praveen Sir
+                explains complex concepts in the simplest way possible."
+              </p>
+            </div>
+            <div
+              class="bg-surface-container-lowest rounded-xl p-8 shadow-level-2 border border-surface-variant"
+            >
+              <div class="flex items-center gap-4 mb-4">
+                <div
+                  class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-headline-md text-headline-md"
+                >
+                  R
+                </div>
+                <div
+                  class="font-label-md text-label-md font-bold text-on-surface"
+                >
+                  Rahul Gupta
+                </div>
+              </div>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant italic"
+              >
+                "Regular mock tests helped me overcome my exam fear. I've seen a
+                massive improvement in my scores."
+              </p>
+            </div>
+            <div
+              class="bg-surface-container-lowest rounded-xl p-8 shadow-level-2 border border-surface-variant"
+            >
+              <div class="flex items-center gap-4 mb-4">
+                <div
+                  class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-headline-md text-headline-md"
+                >
+                  P
+                </div>
+                <div
+                  class="font-label-md text-label-md font-bold text-on-surface"
+                >
+                  Priya Singh
+                </div>
+              </div>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant italic"
+              >
+                "The friendly environment and personal attention make learning
+                fun here. Best coaching in the city!"
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Demo Class CTA Section -->
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-low"
+        id="cta"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div
+            class="bg-primary text-on-primary rounded-xl p-8 md:p-12 shadow-level-3 text-center flex flex-col items-center"
+          >
+            <h2 class="font-headline-lg text-headline-lg mb-4 max-w-2xl">
+              Confused about the right course? Book a free demo class and talk
+              to our mentor.
+            </h2>
+            <div class="flex flex-col sm:flex-row gap-4 mt-6">
+              <button
+                class="bg-secondary-container text-primary font-headline-md text-label-md px-8 py-3 rounded-lg hover:bg-secondary-container/90 transition-colors shadow-level-2"
+              >
+                Call Now
+              </button>
+              <button
+                class="border border-secondary-container text-secondary-container font-headline-md text-label-md px-8 py-3 rounded-lg hover:bg-secondary-container/10 transition-colors flex items-center justify-center gap-2"
+              >
+                <span class="material-symbols-outlined">chat</span>
+                WhatsApp Us
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Contact Section -->
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface"
+        id="contact"
+      >
+        <div class="max-w-container-max mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <!-- Left Side: Contact Info & Map -->
+            <div class="space-y-8">
+              <div>
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-6">
+                  Get in Touch
+                </h2>
+                <div class="space-y-4">
+                  <div class="flex items-start gap-4">
+                    <span class="material-symbols-outlined text-primary mt-1"
+                      >location_on</span
+                    >
+                    <div>
+                      <h4
+                        class="font-label-md text-label-md font-bold text-on-surface"
+                      >
+                        Visit Us
+                      </h4>
+                      <p
+                        class="font-body-md text-body-md text-on-surface-variant"
+                      >
+                        123 Education Hub, Knowledge Park<br />New Delhi, 110001
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4">
+                    <span class="material-symbols-outlined text-primary mt-1"
+                      >call</span
+                    >
+                    <div>
+                      <h4
+                        class="font-label-md text-label-md font-bold text-on-surface"
+                      >
+                        Call Us
+                      </h4>
+                      <p
+                        class="font-body-md text-body-md text-on-surface-variant"
+                      >
+                        +91 98765 43210
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="bg-surface-variant h-64 rounded-xl flex items-center justify-center text-on-surface-variant"
+              >
+                <span class="material-symbols-outlined text-[48px]">map</span>
+                <!-- Google Maps iframe would go here -->
+              </div>
+            </div>
+            <!-- Right Side: Enquiry Form -->
+            <div
+              class="bg-surface-container-lowest p-8 rounded-xl shadow-level-2 border border-surface-variant"
+            >
+              <h3 class="font-headline-md text-headline-md text-primary mb-6">
+                Quick Enquiry
+              </h3>
+              <form class="space-y-4">
+                <div>
+                  <label
+                    class="block font-label-md text-label-md text-on-surface mb-1"
+                    for="name"
+                    >Name</label
+                  >
+                  <input
+                    class="w-full rounded-lg border-outline-variant bg-surface px-4 py-2 text-on-surface focus:border-primary focus:ring-primary font-body-md"
+                    id="name"
+                    placeholder="Your full name"
+                    type="text"
+                  />
+                </div>
+                <div>
+                  <label
+                    class="block font-label-md text-label-md text-on-surface mb-1"
+                    for="phone"
+                    >Phone Number</label
+                  >
+                  <input
+                    class="w-full rounded-lg border-outline-variant bg-surface px-4 py-2 text-on-surface focus:border-primary focus:ring-primary font-body-md"
+                    id="phone"
+                    placeholder="Your contact number"
+                    type="tel"
+                  />
+                </div>
+                <div>
+                  <label
+                    class="block font-label-md text-label-md text-on-surface mb-1"
+                    for="course"
+                    >Course Interested In</label
+                  >
+                  <select
+                    class="w-full rounded-lg border-outline-variant bg-surface px-4 py-2 text-on-surface focus:border-primary focus:ring-primary font-body-md"
+                    id="course"
+                  >
+                    <option value="">Select a course</option>
+                    <option value="ssc">SSC / Railway / Banking</option>
+                    <option value="school">School Tuition Classes</option>
+                    <option value="commerce">Commerce Classes</option>
+                    <option value="typing">Typing / Steno Training</option>
+                    <option value="defense">Army / Police Exam Prep</option>
+                    <option value="personality">Personality Development</option>
+                  </select>
+                </div>
+                <div>
+                  <label
+                    class="block font-label-md text-label-md text-on-surface mb-1"
+                    for="message"
+                    >Message</label
+                  >
+                  <textarea
+                    class="w-full rounded-lg border-outline-variant bg-surface px-4 py-2 text-on-surface focus:border-primary focus:ring-primary font-body-md"
+                    id="message"
+                    placeholder="How can we help you?"
+                    rows="4"
+                  ></textarea>
+                </div>
+                <button
+                  class="w-full bg-primary text-on-primary font-headline-md text-label-md py-3 rounded-lg hover:bg-primary/90 transition-colors shadow-level-2"
+                  type="submit"
+                >
+                  Submit Enquiry
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-highest dark:bg-tertiary full-width bottom-0"
+    >
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap flex flex-col md:flex-row justify-between gap-gutter"
+      >
+        <div class="space-y-4 max-w-sm">
+          <div
+            class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed"
+          >
+            EduPremier Coaching
+          </div>
+          <p
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container"
+          >
+            Empowering students with knowledge, confidence, and the right
+            guidance to achieve their dreams.
+          </p>
+          <div
+            class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container mt-8"
+          >
+            © 2024 EduPremier Coaching Institute. All rights reserved.
+          </div>
+        </div>
+        <div class="flex flex-col gap-4">
+          <a
+            class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed hover:underline transition-all duration-200 font-label-md text-label-md"
+            href="#contact"
+            >Privacy Policy</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed hover:underline transition-all duration-200 font-label-md text-label-md"
+            href="#contact"
+            >Terms of Service</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed hover:underline transition-all duration-200 font-label-md text-label-md"
+            href="#contact"
+            >Refund Policy</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed hover:underline transition-all duration-200 font-label-md text-label-md"
+            href="#home"
+            >Sitemap</a
+          >
+        </div>
+      </div>
+    </footer>
+    <!-- Floating WhatsApp Button -->
+    <a
+      class="fixed bottom-6 right-6 w-14 h-14 bg-secondary-container text-on-secondary-container rounded-full shadow-level-3 flex items-center justify-center hover:scale-105 transition-transform z-50"
+      href="#contact"
+    >
+      <span class="material-symbols-outlined text-[32px] filled">chat</span>
+    </a>
+    <script>
+      const mobileMenuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileMenuIcon = document.getElementById("mobile-menu-icon");
+
+      mobileMenuButton?.addEventListener("click", () => {
+        const isOpen = !mobileMenu?.classList.contains("hidden");
+        mobileMenu?.classList.toggle("hidden", isOpen);
+        mobileMenuButton.setAttribute("aria-expanded", String(!isOpen));
+        if (mobileMenuIcon) mobileMenuIcon.textContent = isOpen ? "menu" : "close";
+      });
+
+      mobileMenu?.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          mobileMenuButton?.setAttribute("aria-expanded", "false");
+          if (mobileMenuIcon) mobileMenuIcon.textContent = "menu";
+        });
+      });
+    </script>
+  </body>
+</html>
